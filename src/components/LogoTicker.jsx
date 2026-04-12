@@ -12,11 +12,9 @@ const logos = [
 
 export default function LogoTicker() {
   return (
-    // Padding py-10 md:py-16 se kam kar ke py-6 md:py-8 kar di gai hai
     <section className="py-6 md:py-8 bg-[#FDF9F1] overflow-hidden relative w-full">
       <style>
         {`
-          /* Mobile Marquee Animation */
           @keyframes marquee {
             0% { transform: translateX(0%); }
             100% { transform: translateX(-50%); }
@@ -26,7 +24,6 @@ export default function LogoTicker() {
             width: max-content;
             animation: marquee 25s linear infinite;
           }
-          /* Prevent wrap and animation on desktop */
           @media (min-width: 768px) {
             .mobile-marquee {
               animation: none !important;
@@ -34,8 +31,6 @@ export default function LogoTicker() {
               display: none !important; 
             }
           }
-          
-          /* Smoke / Fade Effect on Edges */
           .smoke-edges {
             -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
             mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
@@ -44,41 +39,38 @@ export default function LogoTicker() {
       </style>
 
       <div className="max-w-screen-2xl mx-auto px-4 md:px-0">
-        
         <div className="flex overflow-hidden relative w-full smoke-edges py-2 md:justify-center">
           
-          {/* === MOBILE VIEW: Scrolling Track === */}
-          <div className="flex items-center px-4 md:hidden mobile-marquee gap-x-8">
-            
-            {/* FIRST SET */}
-            <div className="flex gap-x-8 items-center px-4">
+          {/* === MOBILE VIEW: Fixed Overlap Issue === */}
+          <div className="flex items-center md:hidden mobile-marquee">
+            {/* FIRST SET - Added flex-shrink-0 and larger gap */}
+            <div className="flex gap-x-12 items-center px-6 flex-shrink-0">
               {logos.map((logo, index) => (
                 <img
                   key={'mobile-original-' + index}
                   src={logo}
                   alt={`Brand Logo Mobile ${index + 1}`}
                   style={{ filter: 'brightness(0) opacity(40%)' }}
-                  // Mobile par fix box: w-24 (96px) aur h-8 (32px)
-                  className="w-24 h-8 object-contain transition-all duration-300"
+                  className="w-24 h-8 object-contain transition-all duration-300 flex-shrink-0"
                 />
               ))}
             </div>
 
-            {/* DUPLICATE SET to fix gaps */}
-            <div className="flex gap-x-8 items-center px-4">
+            {/* DUPLICATE SET - Match the gap and flex-shrink */}
+            <div className="flex gap-x-12 items-center px-6 flex-shrink-0">
               {logos.map((logo, index) => (
                 <img
                   key={'mobile-dup-' + index}
                   src={logo}
                   alt={`Brand Logo Mobile Dup ${index + 1}`}
                   style={{ filter: 'brightness(0) opacity(40%)' }}
-                  className="w-24 h-8 object-contain transition-all duration-300"
+                  className="w-24 h-8 object-contain transition-all duration-300 flex-shrink-0"
                 />
               ))}
             </div>
           </div>
 
-          {/* === DESKTOP VIEW: Static Line === */}
+          {/* === DESKTOP VIEW: Same as before === */}
           <div className="hidden md:flex flex-nowrap items-center md:justify-center md:gap-x-12 px-8 w-max">
             {logos.map((logo, index) => (
               <img
@@ -86,7 +78,6 @@ export default function LogoTicker() {
                 src={logo}
                 alt={`Brand Logo Desktop ${index + 1}`}
                 style={{ filter: 'brightness(0) opacity(40%)' }}
-                // Desktop par fix box: w-28 (112px) aur h-10 (40px)
                 className="w-28 h-10 object-contain transition-all duration-300 hover:[filter:none] hover:opacity-100"
               />
             ))}
