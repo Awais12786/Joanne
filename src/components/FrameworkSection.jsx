@@ -2,24 +2,23 @@ import { motion } from 'framer-motion';
 import ScrollReveal from './ScrollReveal';
 
 const marqueeItems = [
-  "TRAJETÓRIA PROFISSIONAL",
-  "TRAJETÓRIA PROFISSIONAL",
-  "TRAJETÓRIA PROFISSIONAL",
-  "TRAJETÓRIA PROFISSIONAL",
-  "TRAJETÓRIA PROFISSIONAL",
-  "TRAJETÓRIA PROFISSIONAL",
-  "TRAJETÓRIA PROFISSIONAL",
-  "TRAJETÓRIA PROFISSIONAL"
+  "HOW IT WORKS",
+  "HOW IT WORKS",
+  "HOW IT WORKS",
+  "HOW IT WORKS",
+  "HOW IT WORKS",
+  "HOW IT WORKS",
+  "HOW IT WORKS",
+  "HOW IT WORKS"
 ];
 
 export default function FrameworkSection() {
   return (
-    // Yahan pt-8 md:pt-12 kar diya gaya hai top padding kam karne k liye
-    <section id="experience" className="pt-8 md:pt-12 pb-16 md:pb-32 bg-surface">
+    <section id="process" className="pt-8 md:pt-12 pb-16 md:pb-32 bg-surface">
       
       <div className="py-4 mb-12 md:mb-20 overflow-hidden">
         <motion.div
-          className="flex whitespace-nowrap font-oswald text-2xl md:text-4xl uppercase text-primary items-center w-max"
+          className="flex whitespace-nowrap font-oswald text-2xl md:text-4xl uppercase text-[#52267F] items-center w-max"
           animate={{ x: ['0%', '-50%'] }}
           transition={{ repeat: Infinity, ease: 'linear', duration: 150 }}
           style={{ willChange: "transform" }}
@@ -36,102 +35,82 @@ export default function FrameworkSection() {
       <div className="max-w-screen-2xl mx-auto px-4 md:px-8">
         <div className="flex flex-col gap-16 md:gap-24 lg:gap-32 relative">
 
-          {/* Card 1 - Smart Fit */}
+          {/* Step 1 - Tell Us About Your Business */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
-                  <img alt="Smart Fit" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/beatriz-portrait.png" />
+                  <img alt="Tell us about your business" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://media.licdn.com/dms/image/v2/D4E10AQHlX5YQPvWZqQ/image-shrink_800/B4EZz7WH7XJoAg-/0/1773743407083?e=1777233600&v=beta&t=vYQRjtgqWQSxrt-kHXqujFXOY9mGwFKeX1fYzdYLDos" />
                 </div>
-                <div className="absolute -right-4 md:-right-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-secondary-container rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
-                  <span className="font-oswald text-primary text-2xl md:text-3xl">01</span>
+                <div className="absolute -right-4 md:-right-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-[#c9a6e8] rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
+                  <span className="font-oswald text-[#52267F] text-2xl md:text-3xl">01</span>
                 </div>
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center">
-                <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Ago 2025 - Presente</span>
-                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">Smart Fit</h3>
-                <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Consultor de Vendas</p>
-                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">Foco em vendas, relacionamento com cliente, NPS, agenda de eventos e suporte administrativo estratégico.</p>
+                <span className="text-[#9b6dc7] font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Step One</span>
+                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-[#52267F] mb-6 leading-tight uppercase">Get in Touch</h3>
+                <p className="text-[#52267F] font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Share Your Details</p>
+                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">Tell us about your business, your current energy setup, and your goals. We'll take it from there — no jargon, no pressure.</p>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Card 2 - Jazz Side */}
+          {/* Step 2 - We Compare & Negotiate */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row-reverse items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
-                  <img alt="Jazz Side" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/beatriz-bio.png" />
+                  <img alt="We compare and negotiate" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&q=80" />
                 </div>
-                <div className="absolute -left-4 md:-left-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-secondary-container rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
-                  <span className="font-oswald text-primary text-2xl md:text-3xl">02</span>
+                <div className="absolute -left-4 md:-left-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-[#c9a6e8] rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
+                  <span className="font-oswald text-[#52267F] text-2xl md:text-3xl">02</span>
                 </div>
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center text-left lg:text-right">
-                <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Abr 2025 - Ago 2025</span>
-                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">Jazz Side</h3>
-                <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Analista de Marketing</p>
-                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">Atuação no projeto Acelera Jazz Side Abril 2025, focada em resultados e crescimento de marca.</p>
+                <span className="text-[#9b6dc7] font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Step Two</span>
+                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-[#52267F] mb-6 leading-tight uppercase">We Compare</h3>
+                <p className="text-[#52267F] font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Market Analysis</p>
+                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">We search across a wide range of trusted UK suppliers to find the most competitive rates for your business electricity and gas.</p>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Card 3 - Thoughtworks */}
+          {/* Step 3 - Review Your Options */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
-                  <img alt="Thoughtworks" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://media.licdn.com/dms/image/v2/D4D10AQHS7U4GRInGZQ/image-shrink_1280/image-shrink_1280/0/1729228806344?e=1776589200&v=beta&t=kIJFWuD4qnzKB-_o7jyUhZkkXuDye_h3yj8KDl9M40g" />
+                  <img alt="Review your options" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?w=800&q=80" />
                 </div>
-                <div className="absolute -right-4 md:-right-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-secondary-container rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
-                  <span className="font-oswald text-primary text-2xl md:text-3xl">03</span>
+                <div className="absolute -right-4 md:-right-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-[#c9a6e8] rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
+                  <span className="font-oswald text-[#52267F] text-2xl md:text-3xl">03</span>
                 </div>
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center">
-                <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Out 2023 - Dez 2024</span>
-                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">Thoughtworks</h3>
-                <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Field Intern Marketing Americas</p>
-                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">Eventos globais Latam/Norte América, espaço Inovabra, gestão de orçamentos e liderança em ambientes multiculturais.</p>
+                <span className="text-[#9b6dc7] font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Step Three</span>
+                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-[#52267F] mb-6 leading-tight uppercase">You Choose</h3>
+                <p className="text-[#52267F] font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Transparent Recommendations</p>
+                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">We present clear, jargon-free options so you can make an informed decision. No hidden fees, no surprises — just honest advice.</p>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Card 4 - Neoway */}
+          {/* Step 4 - We Handle Everything */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row-reverse items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
-                  <img alt="Neoway" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://media.licdn.com/dms/image/v2/C4D22AQFup5-vwwOzGQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1670612377783?e=1777507200&v=beta&t=KJOU4gGCiQeUOD8OOugObffy5vhbPlSkVOHW6w-XAqY" />
+                  <img alt="We handle everything" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80" />
                 </div>
-                <div className="absolute -left-4 md:-left-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-secondary-container rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
-                  <span className="font-oswald text-primary text-2xl md:text-3xl">04</span>
+                <div className="absolute -left-4 md:-left-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-[#c9a6e8] rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
+                  <span className="font-oswald text-[#52267F] text-2xl md:text-3xl">04</span>
                 </div>
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center text-left lg:text-right">
-                <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Jul 2022 - Jul 2023</span>
-                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">Neoway</h3>
-                <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Estagiária de Marketing de Eventos</p>
-                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">Responsável por eventos internos e externos, gestão de budget e leads via Trello, Jira e Salesforce.</p>
-              </div>
-            </div>
-          </ScrollReveal>
-
-          {/* Card 5 - Iguatemi S.A. */}
-          <ScrollReveal>
-            <div className="flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 relative z-10">
-              <div className="w-full lg:w-5/12 group cursor-pointer relative">
-                <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
-                  <img alt="Iguatemi S.A." className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/beatriz-corporate.png" />
-                </div>
-                <div className="absolute -right-4 md:-right-6 top-6 md:top-10 w-16 h-16 md:w-20 md:h-20 bg-secondary-container rounded-full flex items-center justify-center border-4 border-surface shadow-lg z-20">
-                  <span className="font-oswald text-primary text-2xl md:text-3xl">05</span>
-                </div>
-              </div>
-              <div className="w-full lg:w-5/12 flex flex-col justify-center">
-                <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Out 2021 - Jul 2022</span>
-                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">Iguatemi S.A.</h3>
-                <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Jovem Aprendiz de Marketing</p>
-                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">Suporte em eventos B2C, gestão de fornecedores, CRM e campanhas de E-mail marketing.</p>
+                <span className="text-[#9b6dc7] font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">Step Four</span>
+                <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-[#52267F] mb-6 leading-tight uppercase">We Switch</h3>
+                <p className="text-[#52267F] font-bold mb-2 uppercase tracking-wide text-sm md:text-base">Seamless Transition</p>
+                <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">Sit back and relax. We manage the entire switching process and continue monitoring your contract to ensure you're always on the best deal.</p>
               </div>
             </div>
           </ScrollReveal>

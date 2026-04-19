@@ -7,9 +7,8 @@ import StuckSection from './components/StuckSection'
 import StrategySellsHero from './components/StrategySellsHero'
 import Services from './components/Services'
 import TestimonialQuote from './components/TestimonialQuote'
-import PodcastSection from './components/PodcastSection'
+import FounderStory from './components/FounderStory'
 import FrameworkSection from './components/FrameworkSection'
-import ContentVideosSection from './components/ContentVideosSection'
 import ContactSection from './components/LeadMagnet'
 import Footer from './components/Footer'
 
@@ -26,9 +25,8 @@ function App() {
           <StrategySellsHero />
           <Services />
           <TestimonialQuote />
-          <PodcastSection />
+          <FounderStory />
           <FrameworkSection />
-          <ContentVideosSection />
           <ContactSection />
         </main>
         <Footer />

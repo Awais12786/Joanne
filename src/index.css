@@ -11,7 +11,7 @@ html {
 }
 
 .editorial-shadow {
-    box-shadow: 0 10px 40px -10px rgba(60, 5, 21, 0.05);
+    box-shadow: 0 10px 40px -10px rgba(82, 38, 127, 0.12);
 }
 
 /* ── Custom Scrollbar (Webkit) ────────────────────────── */
@@ -24,16 +24,16 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #FD7636;
+    background: #52267F;
     border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #e5621e;
+    background: #401d63;
 }
 
 /* Firefox scrollbar */
 html {
     scrollbar-width: thin;
-    scrollbar-color: #FD7636 transparent;
+    scrollbar-color: #52267F transparent;
 }

@@ -4,16 +4,16 @@ import ScrollReveal from './ScrollReveal';
 
 const testimonials = [
   {
-    quote: "ME DEDICANDO AO QUE JÁ SEI E ME DEDICANDO O DOBRO PARA O QUE PRECISO MELHORAR.",
-    name: "Beatriz Cavalcante",
+    quote: "JOANNE HELPED ME SET UP MY ENERGY, BROADBAND, AND BOILER COVER IN ONE PLACE — AND I GOT £100 CASHBACK!",
+    name: "New Homeowner, UK",
   },
   {
-    quote: "FOCO EM CONSTRUIR EXPERIÊNCIAS DE MARCA E RESULTADOS ESTRATÉGICOS.",
-    name: "Marketing & Eventos",
+    quote: "THE SAVINGS DON'T STOP AT THE SWITCH... THEY CONTINUE EVERY MONTH THROUGH CASHBACK ON NORMAL SPENDING.",
+    name: "Joanne Bate",
   },
   {
-    quote: "EXPERIÊNCIA NA ORGANIZAÇÃO E EXECUÇÃO DE EVENTOS GLOBAIS E MARKETING DE INFLUÊNCIA.",
-    name: "Professional Profile",
+    quote: "SHE OPTIMISED MY ENTIRE SETUP, SAVING ME AROUND £100 PER MONTH WITH £150 CASHBACK. ABSOLUTELY BRILLIANT.",
+    name: "Existing Homeowner, UK",
   },
 ];
 
@@ -31,10 +31,10 @@ export default function TestimonialQuote() {
   const current = testimonials[currentIndex];
 
   return (
-    <section className="py-16 md:py-32 bg-[#ffe8e0] text-primary text-center overflow-hidden">
+    <section className="py-16 md:py-32 bg-[#ede4f7] text-[#52267F] text-center overflow-hidden">
       <div className="max-w-4xl mx-auto px-4 md:px-8 text-center">
         <ScrollReveal>
-          <div className="flex justify-center gap-1 text-secondary-container mb-8">
+          <div className="flex justify-center gap-1 text-[#9b6dc7] mb-8">
             {[...Array(5)].map((_, i) => (
               <span key={i} className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
             ))}
@@ -52,8 +52,8 @@ export default function TestimonialQuote() {
                 transition={{ duration: 0.4, ease: 'easeInOut' }}
                 className="relative"
               >
-                <span className="material-symbols-outlined text-secondary text-5xl md:text-8xl opacity-10 absolute -top-8 md:-top-12 -left-4 md:-left-16 -z-0">format_quote</span>
-                <h3 className="text-2xl md:text-4xl lg:text-5xl font-oswald text-primary leading-tight uppercase relative z-10 italic">
+                <span className="material-symbols-outlined text-[#9b6dc7] text-5xl md:text-8xl opacity-10 absolute -top-8 md:-top-12 -left-4 md:-left-16 -z-0">format_quote</span>
+                <h3 className="text-2xl md:text-4xl lg:text-5xl font-oswald text-[#52267F] leading-tight uppercase relative z-10 italic">
                   "{current.quote}"
                 </h3>
               </motion.div>
@@ -66,7 +66,7 @@ export default function TestimonialQuote() {
             <div className="flex items-center gap-6">
               <div
                 onClick={handlePrev}
-                className="w-10 h-10 md:w-12 md:h-12 rounded-full border border-primary flex items-center justify-center cursor-pointer hover:bg-primary hover:text-white transition-colors"
+                className="w-10 h-10 md:w-12 md:h-12 rounded-full border border-[#52267F] flex items-center justify-center cursor-pointer hover:bg-[#52267F] hover:text-white transition-colors"
               >
                 <span className="material-symbols-outlined text-inherit">arrow_back</span>
               </div>
@@ -78,7 +78,7 @@ export default function TestimonialQuote() {
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.3 }}
-                  className="font-script text-2xl md:text-3xl text-primary min-w-[120px]"
+                  className="font-script text-2xl md:text-3xl text-[#52267F] min-w-[120px]"
                 >
                   {current.name}
                 </motion.p>
@@ -86,7 +86,7 @@ export default function TestimonialQuote() {
 
               <div
                 onClick={handleNext}
-                className="w-10 h-10 md:w-12 md:h-12 rounded-full border border-primary flex items-center justify-center cursor-pointer hover:bg-primary hover:text-white transition-colors"
+                className="w-10 h-10 md:w-12 md:h-12 rounded-full border border-[#52267F] flex items-center justify-center cursor-pointer hover:bg-[#52267F] hover:text-white transition-colors"
               >
                 <span className="material-symbols-outlined text-inherit">arrow_forward</span>
               </div>

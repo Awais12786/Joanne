@@ -2,24 +2,23 @@ import { motion } from 'framer-motion';
 import ScrollReveal from './ScrollReveal';
 
 const marqueeItems = [
-  "Marketing e Vendas",
-  "Eventos",
-  "Comercial",
-  "Experiência do Cliente",
-  "Marketing e Vendas",
-  "Eventos",
-  "Comercial",
-  "Experiência do Cliente"
+  "Business Electricity",
+  "Business Gas",
+  "Energy Consultancy",
+  "Auto-Switching",
+  "Business Electricity",
+  "Business Gas",
+  "Energy Consultancy",
+  "Auto-Switching"
 ];
 
 export default function StuckSection() {
   return (
-    <section id="strategy" className="pt-8 md:pt-12 pb-16 md:pb-32 bg-primary overflow-hidden text-surface">
+    <section id="why-us" className="pt-8 md:pt-12 pb-16 md:pb-32 bg-[#52267F] overflow-hidden text-surface">
       <div className="overflow-hidden mb-10 md:mb-16 py-2">
         
-        {/* Duration ko 150 kar diya hai ultra-smooth aur slow speed k liye */}
         <motion.div
-          className="flex whitespace-nowrap font-oswald italic text-2xl md:text-4xl uppercase tracking-tighter text-secondary-container items-center w-max"
+          className="flex whitespace-nowrap font-oswald italic text-2xl md:text-4xl uppercase tracking-tighter text-[#c9a6e8] items-center w-max"
           animate={{ x: ['0%', '-50%'] }}
           transition={{ repeat: Infinity, ease: 'linear', duration: 150 }}
           style={{ willChange: "transform" }}
@@ -37,34 +36,34 @@ export default function StuckSection() {
         <div>
           <ScrollReveal>
             <h3 className="text-4xl md:text-6xl font-oswald leading-[1.1] mb-8 uppercase">
-              EXPERIÊNCIA ESTRATÉGICA EM MARKETING E EVENTOS
+              WHY CHOOSE YOUR ENERGY CONSULTANT?
             </h3>
           </ScrollReveal>
           <ScrollReveal delay={0.15}>
             <ul className="space-y-6 mb-12">
               <li className="flex items-start gap-4">
-                <span className="text-secondary-container text-2xl">◆</span>
-                <p className="text-lg md:text-xl opacity-80 leading-relaxed">Atuação na organização e execução de eventos globais (Latam/Américas).</p>
+                <span className="text-[#c9a6e8] text-2xl">◆</span>
+                <p className="text-lg md:text-xl opacity-80 leading-relaxed">Independent and transparent advice — no ties to any single supplier.</p>
               </li>
               <li className="flex items-start gap-4">
-                <span className="text-secondary-container text-2xl">◆</span>
-                <p className="text-lg md:text-xl opacity-80 leading-relaxed">Especialista em marketing de influência e produção de conteúdo estratégico.</p>
+                <span className="text-[#c9a6e8] text-2xl">◆</span>
+                <p className="text-lg md:text-xl opacity-80 leading-relaxed">Personal service with a single point of contact — your dedicated consultant, Joanne Bate.</p>
               </li>
               <li className="flex items-start gap-4">
-                <span className="text-secondary-container text-2xl">◆</span>
-                <p className="text-lg md:text-xl opacity-80 leading-relaxed">Foco comercial em gestão de carteira, metas e dashboards de performance.</p>
+                <span className="text-[#c9a6e8] text-2xl">◆</span>
+                <p className="text-lg md:text-xl opacity-80 leading-relaxed">No hidden fees — we do the hard work, so you don't have to.</p>
               </li>
             </ul>
           </ScrollReveal>
           <ScrollReveal delay={0.3}>
-            <a href="#experience" className="inline-block bg-secondary text-white px-8 md:px-10 py-3 md:py-4 rounded-full text-base md:text-lg font-bold hover:scale-105 transition-transform uppercase">
-              Ver Trajetória
+            <a href="#contact" className="inline-block bg-white text-[#52267F] px-8 md:px-10 py-3 md:py-4 rounded-full text-base md:text-lg font-bold hover:scale-105 transition-transform uppercase">
+              Start Saving Today
             </a>
           </ScrollReveal>
         </div>
         <ScrollReveal direction="right" distance={40}>
           <div className="relative flex justify-center mt-10 md:mt-0">
-            <img alt="Beatriz Cavalcante - Marketing & Events" className="w-full max-w-md aspect-square object-cover rounded-xl shadow-2xl" src="https://eventsby8.com/wp-content/uploads/2025/06/event-managers-1353x900.jpg" />
+            <img alt="Energy consultancy meeting" className="w-full max-w-md aspect-square object-cover rounded-xl shadow-2xl" src="https://images.unsplash.com/photo-1560472355-536de3962603?w=800&q=80" />
           </div>
         </ScrollReveal>
       </div>
